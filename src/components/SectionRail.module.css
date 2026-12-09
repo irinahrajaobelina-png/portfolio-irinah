@@ -1,0 +1,107 @@
+.rail {
+  position: fixed;
+  right: clamp(0.9rem, 2vw, 1.8rem);
+  top: 50%;
+  z-index: 95;
+  transform: translateY(-50%);
+}
+
+.rail::before {
+  content: '';
+  position: absolute;
+  right: 3px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: var(--soft-line);
+}
+
+.progress {
+  position: absolute;
+  right: 3px;
+  top: 8px;
+  bottom: 8px;
+  z-index: 0;
+  width: 2px;
+  margin-right: -0.5px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--accent-deep), var(--accent) 62%, var(--accent-soft));
+  transform-origin: top center;
+}
+
+.rail ol {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  padding-block: 0.2rem;
+}
+
+.label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: rgba(250, 248, 242, 0.82);
+  backdrop-filter: blur(8px);
+  font-family: var(--mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(8px);
+  pointer-events: none;
+  transition: opacity 0.28s ease, transform 0.28s ease, color 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.index {
+  color: var(--accent);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--muted);
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease,
+    transform 0.28s ease;
+}
+
+.link:hover .label,
+.link:focus-visible .label {
+  opacity: 1;
+  transform: translateX(0);
+  color: var(--ink);
+  border-color: var(--accent-soft);
+}
+
+.link:hover .dot,
+.link:focus-visible .dot {
+  border-color: var(--accent);
+  transform: scale(1.15);
+}
+
+.active .dot {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-wash);
+}
+
+@media (max-width: 1100px) {
+  .rail {
+    display: none;
+  }
+}

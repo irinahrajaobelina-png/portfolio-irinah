@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Maquette de l’application de soutien psychologique, hackathon externe</title>
+  <rect width="1200" height="900" fill="#E9F0E7"/>
+  <path d="M0 760c240-120 420-20 620-130s330-30 580 60v210H0z" fill="#C9D7C5" opacity="0.65"/>
+  <circle cx="180" cy="180" r="120" fill="#F3D6C5" opacity="0.8"/>
+  <g transform="translate(120 95)">
+    <rect width="960" height="700" rx="34" fill="#FFFFFF"/>
+    <rect width="960" height="76" rx="34" fill="#F8F6F1"/>
+    <rect y="46" width="960" height="30" fill="#F8F6F1"/>
+    <text x="46" y="48" font-family="Courier New, monospace" font-size="15" letter-spacing="3" fill="#88847F">HACKATHON EXTERNE / RESSOURCES</text>
+    <text x="46" y="148" font-family="Georgia, serif" font-size="38" fill="#37312F">Un espace pour se poser</text>
+    <text x="46" y="182" font-family="Arial, sans-serif" font-size="17" fill="#88847F">Stress · overthinking · crises de panique</text>
+    <g transform="translate(46 224)">
+      <rect width="280" height="340" rx="26" fill="#F4F1FA"/>
+      <circle cx="140" cy="130" r="78" fill="#DCD5F4"/>
+      <path d="M110 132c18-20 36-20 54 0" fill="none" stroke="#37312F" stroke-width="6" stroke-linecap="round"/>
+      <text x="28" y="268" font-family="Georgia, serif" font-size="23" fill="#37312F">Respiration</text>
+      <text x="28" y="302" font-family="Arial, sans-serif" font-size="15" fill="#88847F">Exercice guidé</text>
+    </g>
+    <g transform="translate(350 224)">
+      <rect width="280" height="340" rx="26" fill="#F8F6F1"/>
+      <rect x="40" y="48" width="200" height="120" rx="20" fill="#F3D6C5"/>
+      <text x="28" y="268" font-family="Georgia, serif" font-size="23" fill="#37312F">Compréhension</text>
+      <text x="28" y="302" font-family="Arial, sans-serif" font-size="15" fill="#88847F">Contenus clairs</text>
+    </g>
+    <g transform="translate(654 224)">
+      <rect width="260" height="340" rx="26" fill="#FAF8F2"/>
+      <path d="M40 150c60-80 120-80 180 0" fill="none" stroke="#C9D7C5" stroke-width="24" stroke-linecap="round"/>
+      <text x="28" y="268" font-family="Georgia, serif" font-size="23" fill="#37312F">Accompagnement</text>
+      <text x="28" y="302" font-family="Arial, sans-serif" font-size="15" fill="#88847F">Parcours apaisant</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title">
+  <title id="title">Portrait illustratif à remplacer par une photographie</title>
+  <rect width="900" height="1100" fill="#FAF8F2"/>
+  <circle cx="760" cy="180" r="120" fill="#F3D6C5" opacity="0.75"/>
+  <circle cx="110" cy="900" r="170" fill="#C9D7C5" opacity="0.6"/>
+  <path d="M120 1020V430c0-183 148-331 331-331s331 148 331 331v590H120z" fill="#DCD5F4"/>
+  <path d="M120 1020V430c0-183 148-331 331-331s331 148 331 331v590" fill="none" stroke="#37312F" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="451" cy="470" r="165" fill="#F3D6C5"/>
+  <path d="M286 452c8-114 70-190 165-190 96 0 158 76 165 190-24-58-45-91-81-108-42 32-121 44-208 26-17 24-29 50-41 82z" fill="#37312F" opacity="0.88"/>
+  <path d="M170 1020c18-218 124-328 281-328s263 110 281 328H170z" fill="#37312F" opacity="0.88"/>
+  <path d="M365 715c29 44 58 66 86 66s57-22 86-66" fill="none" stroke="#FAF8F2" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#37312F" stroke-opacity="0.25" stroke-width="2">
+    <circle cx="451" cy="470" r="215"/>
+    <circle cx="451" cy="470" r="260" stroke-dasharray="4 12"/>
+  </g>
+  <text x="64" y="90" font-family="Courier New, monospace" font-size="22" letter-spacing="5" fill="#88847F">PORTRAIT</text>
+  <text x="64" y="1070" font-family="Courier New, monospace" font-size="18" letter-spacing="3" fill="#88847F">IMAGE À REMPLACER</text>
+</svg>

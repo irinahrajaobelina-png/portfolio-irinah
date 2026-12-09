@@ -1,0 +1,125 @@
+.contact {
+  overflow: hidden;
+  background: var(--ivory);
+}
+
+.head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.contact h2 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.magnetic {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.mainCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1.1rem 1.6rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--ivory);
+  font-size: 0.9rem;
+  box-shadow: 0 18px 40px rgba(182, 91, 61, 0.22);
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.mainCta:hover {
+  background: var(--accent-deep);
+  box-shadow: 0 24px 52px rgba(182, 91, 61, 0.28);
+  transform: translateY(-2px);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 3rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--line);
+}
+
+.detail {
+  display: grid;
+  align-content: start;
+  gap: 0.8rem;
+  padding: 1.6rem;
+  background: var(--ivory);
+  transition: background 0.3s ease;
+}
+
+.detail:hover {
+  background: var(--white);
+}
+
+.detail:hover .label {
+  color: var(--accent-deep);
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.value {
+  font-family: var(--display);
+  font-size: clamp(1.25rem, 2vw, 1.8rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.detail button {
+  justify-self: start;
+}
+
+.phones {
+  display: grid;
+  gap: 0.3rem;
+  font-family: var(--display);
+  font-size: 1.5rem;
+}
+
+.phones a:hover,
+.value:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.closing {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  font-family: var(--display);
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+}

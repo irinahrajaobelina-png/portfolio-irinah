@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Maquette de la plateforme de gestion de stage</title>
+  <rect width="1200" height="900" fill="#EDE9F8"/>
+  <circle cx="1040" cy="120" r="150" fill="#DCD5F4"/>
+  <circle cx="120" cy="800" r="190" fill="#C9D7C5" opacity="0.55"/>
+  <g transform="translate(115 105)">
+    <rect width="970" height="680" rx="30" fill="#FFFFFF"/>
+    <rect width="970" height="76" rx="30" fill="#F8F6F1"/>
+    <rect y="46" width="970" height="30" fill="#F8F6F1"/>
+    <circle cx="42" cy="38" r="8" fill="#F3D6C5"/>
+    <circle cx="68" cy="38" r="8" fill="#DCD5F4"/>
+    <circle cx="94" cy="38" r="8" fill="#C9D7C5"/>
+    <text x="140" y="46" font-family="Courier New, monospace" font-size="17" letter-spacing="3" fill="#88847F">STAGE / TABLEAU DE BORD</text>
+    <rect x="0" y="76" width="220" height="604" fill="#F4F1FA"/>
+    <text x="34" y="132" font-family="Georgia, serif" font-size="28" fill="#37312F">Stage</text>
+    <g fill="#88847F" font-family="Arial, sans-serif" font-size="17">
+      <text x="34" y="200">Vue d’ensemble</text>
+      <text x="34" y="246">Offres</text>
+      <text x="34" y="292">Candidatures</text>
+      <text x="34" y="338">Conventions</text>
+      <text x="34" y="384">Étudiants</text>
+    </g>
+    <rect x="18" y="176" width="184" height="42" rx="12" fill="#DCD5F4"/>
+    <text x="34" y="204" font-family="Arial, sans-serif" font-size="17" fill="#37312F">Vue d’ensemble</text>
+    <text x="268" y="146" font-family="Georgia, serif" font-size="36" fill="#37312F">Suivi des stages</text>
+    <text x="268" y="178" font-family="Arial, sans-serif" font-size="17" fill="#88847F">Organisation du parcours universitaire</text>
+    <g transform="translate(268 214)">
+      <rect width="200" height="108" rx="18" fill="#FAF8F2"/>
+      <text x="22" y="42" font-family="Courier New, monospace" font-size="15" fill="#88847F">EN COURS</text>
+      <text x="22" y="84" font-family="Georgia, serif" font-size="38" fill="#37312F">12</text>
+    </g>
+    <g transform="translate(488 214)">
+      <rect width="200" height="108" rx="18" fill="#FAF8F2"/>
+      <text x="22" y="42" font-family="Courier New, monospace" font-size="15" fill="#88847F">VALIDÉS</text>
+      <text x="22" y="84" font-family="Georgia, serif" font-size="38" fill="#37312F">08</text>
+    </g>
+    <g transform="translate(708 214)">
+      <rect width="194" height="108" rx="18" fill="#FAF8F2"/>
+      <text x="22" y="42" font-family="Courier New, monospace" font-size="15" fill="#88847F">À TRAITER</text>
+      <text x="22" y="84" font-family="Georgia, serif" font-size="38" fill="#37312F">04</text>
+    </g>
+    <g transform="translate(268 356)">
+      <rect width="634" height="250" rx="20" fill="#F8F6F1"/>
+      <text x="26" y="42" font-family="Georgia, serif" font-size="23" fill="#37312F">Dossiers récents</text>
+      <g font-family="Arial, sans-serif" font-size="16" fill="#37312F">
+        <text x="26" y="96">Candidature · Développement web</text>
+        <text x="26" y="148">Convention · Stage en entreprise</text>
+        <text x="26" y="200">Validation · Rapport de stage</text>
+      </g>
+      <g fill="#DCD5F4">
+        <rect x="500" y="76" width="100" height="12" rx="6"/>
+        <rect x="500" y="128" width="80" height="12" rx="6"/>
+        <rect x="500" y="180" width="110" height="12" rx="6"/>
+      </g>
+    </g>
+  </g>
+</svg>

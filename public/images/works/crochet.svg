@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Maquette de la boutique e-commerce de crochet</title>
+  <rect width="1200" height="900" fill="#F8ECE3"/>
+  <circle cx="1000" cy="160" r="160" fill="#F3D6C5"/>
+  <circle cx="160" cy="780" r="160" fill="#C9D7C5" opacity="0.5"/>
+  <g transform="translate(110 90)">
+    <rect width="980" height="720" rx="32" fill="#FFFFFF"/>
+    <text x="54" y="76" font-family="Courier New, monospace" font-size="14" letter-spacing="4" fill="#88847F">BOUTIQUE · PROJET PERSONNEL</text>
+    <text x="54" y="136" font-family="Georgia, serif" font-size="42" fill="#37312F">Sacs &amp; accessoires</text>
+    <text x="54" y="170" font-family="Arial, sans-serif" font-size="17" fill="#88847F">Pièces en crochet, faites main</text>
+    <g transform="translate(54 210)">
+      <rect width="470" height="430" rx="28" fill="#FAF8F2"/>
+      <g transform="translate(235 190)">
+        <path d="M-110 -70h220l-26 190h-168z" fill="#F3D6C5"/>
+        <path d="M-110 -70c0-70 220-70 220 0" fill="none" stroke="#37312F" stroke-width="8"/>
+        <g stroke="#37312F" stroke-opacity="0.35" stroke-width="4" fill="none">
+          <path d="M-90 -20c30 20 60 20 90 0s60-20 90 0"/>
+          <path d="M-85 30c28 20 56 20 85 0s57-20 85 0"/>
+          <path d="M-78 80c26 18 52 18 78 0s52-18 78 0"/>
+        </g>
+      </g>
+      <text x="28" y="404" font-family="Georgia, serif" font-size="24" fill="#37312F">Sac Papaye</text>
+    </g>
+    <g transform="translate(556 210)">
+      <rect width="370" height="120" rx="20" fill="#F4F1FA"/>
+      <text x="26" y="44" font-family="Courier New, monospace" font-size="14" fill="#88847F">DÉCOUVRIR</text>
+      <text x="26" y="82" font-family="Arial, sans-serif" font-size="17" fill="#37312F">Voir les détails du produit</text>
+      <rect width="370" height="120" y="150" rx="20" fill="#F8F6F1"/>
+      <text x="26" y="194" font-family="Courier New, monospace" font-size="14" fill="#88847F">INFORMATIONS</text>
+      <text x="26" y="232" font-family="Arial, sans-serif" font-size="17" fill="#37312F">Matière, dimensions, entretien</text>
+      <rect y="300" width="370" height="130" rx="24" fill="#DCD5F4"/>
+      <text x="26" y="350" font-family="Georgia, serif" font-size="25" fill="#37312F">Commander</text>
+      <text x="26" y="388" font-family="Arial, sans-serif" font-size="16" fill="#37312F">Commande en ligne</text>
+    </g>
+  </g>
+</svg>

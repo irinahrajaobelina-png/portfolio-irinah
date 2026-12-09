@@ -1,0 +1,180 @@
+.expertise {
+  background: var(--ivory);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(3rem, 7vw, 7rem);
+  align-items: start;
+}
+
+.intro {
+  position: sticky;
+  top: 7rem;
+}
+
+.intro h2 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.note {
+  display: flex;
+  gap: 1rem;
+  max-width: 360px;
+  margin-top: 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.note span {
+  font-family: var(--display);
+  font-size: 3rem;
+  line-height: 0.5;
+  color: var(--lavender);
+}
+
+.groups {
+  display: grid;
+  gap: 1rem;
+}
+
+.group {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--white);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.group:hover {
+  border-color: var(--accent-soft);
+}
+
+.group.open {
+  border-color: var(--accent);
+  box-shadow: 0 18px 50px rgba(182, 91, 61, 0.1);
+}
+
+.groupButton {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.2rem 1.4rem;
+  text-align: left;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--lavender);
+  color: var(--ink);
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.group:hover .icon {
+  transform: rotate(-6deg) scale(1.04);
+}
+
+.open .icon {
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.groupText {
+  display: grid;
+  flex: 1;
+}
+
+.groupText strong {
+  font-family: var(--display);
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
+
+.groupText small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.count {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  color: var(--muted);
+}
+
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+
+.panel {
+  overflow: hidden;
+}
+
+.panel ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0 1.4rem 1.4rem 6rem;
+}
+
+.panel li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--soft-line);
+  border-radius: 999px;
+  background: var(--ivory);
+  font-size: 0.82rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.panel li:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--accent-wash);
+}
+
+.skillMark {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  transition: transform 0.25s ease;
+}
+
+.panel li:hover .skillMark {
+  transform: scale(1.5);
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .groupButton {
+    padding: 1rem;
+  }
+
+  .panel ul {
+    padding-left: 1rem;
+  }
+}

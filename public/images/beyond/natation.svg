@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Illustration abstraite de la natation</title>
+  <rect width="800" height="800" fill="#E9F0E7"/>
+  <circle cx="400" cy="400" r="300" fill="#C9D7C5"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round">
+    <path d="M60 300c90-60 180-60 270 0s180 60 270 0 180-60 200-10"/>
+    <path d="M50 400c90-60 180-60 270 0s180 60 270 0 180-60 210-10"/>
+    <path d="M60 500c90-60 180-60 270 0s180 60 270 0 180-60 200-10"/>
+    <path d="M50 600c90-60 180-60 270 0s180 60 270 0 180-60 210-10"/>
+  </g>
+  <circle cx="290" cy="340" r="32" fill="#37312F"/>
+  <path d="M255 390c40-26 80-26 110 0l110 40-120 70-120-50z" fill="#F3D6C5"/>
+  <path d="M470 420c60-40 110-30 150 10" stroke="#37312F" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <text x="48" y="70" font-family="Courier New, monospace" font-size="20" letter-spacing="5" fill="#88847F">03 / NATATION</text>
+</svg>

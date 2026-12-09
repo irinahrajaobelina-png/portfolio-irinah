@@ -1,0 +1,33 @@
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 80svh;
+  padding: clamp(9rem, 15vw, 14rem) 0 6rem;
+  text-align: center;
+}
+
+.page h1 {
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+}
+
+.page h1 em {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.page p {
+  color: var(--muted);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 2.5rem;
+  padding: 0.85rem 1.3rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--ivory);
+  font-size: 0.85rem;
+}

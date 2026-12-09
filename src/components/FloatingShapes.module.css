@@ -1,0 +1,375 @@
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  display: block;
+  will-change: transform;
+}
+
+.blobA,
+.blobB,
+.blobC {
+  border-radius: 50%;
+  filter: blur(1px);
+  opacity: 0.7;
+}
+
+.blobA {
+  background: var(--lavender);
+  animation: driftA 17s ease-in-out infinite alternate;
+}
+
+.blobB {
+  background: var(--peach);
+  animation: driftB 21s ease-in-out infinite alternate;
+}
+
+.blobC {
+  background: var(--sage);
+  opacity: 0.6;
+  animation: driftA 24s ease-in-out infinite alternate-reverse;
+}
+
+.ringA,
+.ringB {
+  border-radius: 50%;
+  animation: spin 40s linear infinite;
+}
+
+.ringA {
+  border: 1px dashed var(--accent);
+  opacity: 0.32;
+}
+
+.ringB {
+  border: 1px solid var(--line);
+  opacity: 0.5;
+  animation-duration: 56s;
+  animation-direction: reverse;
+}
+
+.spark {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.4;
+  animation: driftB 13s ease-in-out infinite alternate;
+}
+
+/* Default composition */
+.blobA {
+  top: -6%;
+  left: -8%;
+  width: min(30vw, 360px);
+  height: min(30vw, 360px);
+}
+
+.blobB {
+  right: -9%;
+  top: 52%;
+  width: min(24vw, 300px);
+  height: min(24vw, 300px);
+}
+
+.blobC {
+  bottom: -8%;
+  left: 32%;
+  width: min(16vw, 200px);
+  height: min(16vw, 200px);
+}
+
+.ringA {
+  top: 18%;
+  right: 12%;
+  width: min(15vw, 190px);
+  height: min(15vw, 190px);
+}
+
+.ringB {
+  bottom: 10%;
+  left: 6%;
+  width: min(11vw, 140px);
+  height: min(11vw, 140px);
+}
+
+.spark {
+  top: 42%;
+  left: 46%;
+}
+
+/* About */
+.about .blobA {
+  top: -10%;
+  right: -6%;
+  left: auto;
+  width: min(24vw, 300px);
+  height: min(24vw, 300px);
+  background: var(--accent-soft);
+  opacity: 0.55;
+}
+
+.about .blobB {
+  left: -10%;
+  top: 60%;
+  right: auto;
+  width: min(20vw, 260px);
+  height: min(20vw, 260px);
+  background: var(--sage);
+}
+
+.about .blobC {
+  display: none;
+}
+
+.about .ringA {
+  left: 48%;
+  top: 6%;
+  right: auto;
+}
+
+.about .ringB {
+  right: 18%;
+  bottom: 4%;
+  left: auto;
+}
+
+.about .spark {
+  left: 8%;
+  top: 40%;
+}
+
+/* Work */
+.work .blobA {
+  top: 3%;
+  left: -12%;
+  width: min(26vw, 320px);
+  height: min(26vw, 320px);
+  background: var(--peach);
+}
+
+.work .blobB {
+  right: -12%;
+  top: 38%;
+  width: min(22vw, 280px);
+  height: min(22vw, 280px);
+  background: var(--lavender);
+}
+
+.work .blobC {
+  left: 20%;
+  bottom: 6%;
+  background: var(--accent-soft);
+}
+
+.work .ringA {
+  right: 22%;
+  top: 8%;
+}
+
+.work .ringB {
+  left: 40%;
+  bottom: 2%;
+}
+
+.work .spark {
+  right: 10%;
+  top: 70%;
+}
+
+/* Journey */
+.journey .blobA {
+  top: 8%;
+  left: -10%;
+  width: min(20vw, 250px);
+  height: min(20vw, 250px);
+  background: var(--sage);
+}
+
+.journey .blobB {
+  right: -8%;
+  top: 6%;
+  width: min(18vw, 220px);
+  height: min(18vw, 220px);
+  background: var(--peach);
+}
+
+.journey .blobC {
+  display: none;
+}
+
+.journey .ringA {
+  left: 60%;
+  top: 2%;
+}
+
+.journey .ringB {
+  right: 6%;
+  bottom: 14%;
+  left: auto;
+}
+
+.journey .spark {
+  left: 4%;
+  top: 60%;
+}
+
+/* Beyond */
+.beyond .blobA {
+  top: -8%;
+  left: 30%;
+  width: min(22vw, 280px);
+  height: min(22vw, 280px);
+  background: var(--lavender);
+}
+
+.beyond .blobB {
+  right: -10%;
+  bottom: -6%;
+  top: auto;
+  width: min(20vw, 250px);
+  height: min(20vw, 250px);
+  background: var(--peach);
+}
+
+.beyond .blobC {
+  left: -8%;
+  bottom: 10%;
+  background: var(--sage);
+}
+
+.beyond .ringA {
+  right: 16%;
+  top: 10%;
+}
+
+.beyond .ringB {
+  left: 12%;
+  top: 20%;
+}
+
+.beyond .spark {
+  right: 30%;
+  bottom: 12%;
+}
+
+/* Contact */
+.contact .blobA {
+  top: 4%;
+  left: -8%;
+  width: min(26vw, 320px);
+  height: min(26vw, 320px);
+  background: var(--accent-soft);
+  opacity: 0.6;
+}
+
+.contact .blobB {
+  right: -6%;
+  bottom: 8%;
+  top: auto;
+  width: min(24vw, 300px);
+  height: min(24vw, 300px);
+  background: var(--lavender);
+}
+
+.contact .blobC {
+  display: none;
+}
+
+.contact .ringA {
+  right: 10%;
+  top: 12%;
+}
+
+.contact .ringB {
+  left: 20%;
+  bottom: 6%;
+}
+
+.contact .spark {
+  left: 60%;
+  top: 8%;
+}
+
+/* Project page hero */
+.project .blobA {
+  top: -14%;
+  right: -8%;
+  left: auto;
+  width: min(24vw, 300px);
+  height: min(24vw, 300px);
+  background: var(--lavender);
+}
+
+.project .blobB {
+  left: -12%;
+  top: 30%;
+  right: auto;
+  width: min(20vw, 260px);
+  height: min(20vw, 260px);
+  background: var(--peach);
+}
+
+.project .blobC {
+  display: none;
+}
+
+.project .ringA {
+  left: 56%;
+  top: 0;
+  right: auto;
+}
+
+.project .ringB {
+  right: 20%;
+  bottom: 12%;
+  left: auto;
+}
+
+.project .spark {
+  left: 8%;
+  top: 60%;
+}
+
+@media (max-width: 760px) {
+  .blobA,
+  .blobB,
+  .blobC {
+    opacity: 0.45;
+  }
+
+  .ringA,
+  .ringB {
+    display: none;
+  }
+}
+
+@keyframes driftA {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(26px, -34px, 0) rotate(16deg);
+  }
+}
+
+@keyframes driftB {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-30px, 26px, 0) scale(1.06);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

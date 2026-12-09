@@ -1,0 +1,379 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  padding-top: clamp(8rem, 13vh, 11rem);
+  padding-bottom: clamp(6rem, 9vw, 9rem);
+  overflow: hidden;
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+  gap: clamp(3rem, 7vw, 8rem);
+  align-items: center;
+}
+
+.shape {
+  position: absolute;
+  z-index: 0;
+  display: block;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.shapeOne {
+  top: 5%;
+  left: -12%;
+  width: min(32vw, 440px);
+  height: min(32vw, 440px);
+  background: var(--lavender);
+}
+
+.shapeTwo {
+  right: -10%;
+  top: 34%;
+  width: min(28vw, 380px);
+  height: min(28vw, 380px);
+  background: var(--peach);
+}
+
+.ring {
+  position: absolute;
+  top: 15%;
+  right: 8%;
+  z-index: 0;
+  display: block;
+  width: min(17vw, 230px);
+  height: min(17vw, 230px);
+  border: 1px dashed var(--accent);
+  border-radius: 50%;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.copy {
+  position: relative;
+  z-index: 2;
+  container-type: inline-size;
+}
+
+.name {
+  margin: clamp(1.4rem, 3vw, 2.4rem) 0 1.4rem;
+  font-size: clamp(2.7rem, 15cqw, 7.6rem);
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+  max-width: 100%;
+}
+
+.lineMask {
+  display: block;
+  overflow: hidden;
+  padding-top: 0.05em;
+  margin-top: -0.05em;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.lineInner {
+  display: block;
+  will-change: transform;
+}
+
+.secondLine {
+  padding-left: clamp(0px, 5vw, 90px);
+}
+
+.name em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.role {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tagline {
+  max-width: 25ch;
+  margin-top: 1.3rem;
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 2.5vw, 2.3rem);
+  line-height: 1.12;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.8rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sage);
+  box-shadow: 0 0 0 4px rgba(201, 215, 197, 0.45);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.magnetic {
+  display: inline-flex;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.88rem 1.25rem;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.cta:hover {
+  background: var(--white);
+  border-color: var(--accent);
+  color: var(--accent-deep);
+}
+
+.primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--ivory);
+}
+
+.primary:hover {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+  color: var(--ivory);
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+}
+
+.visual {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 440px);
+}
+
+.portraitFrame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border-radius: 48% 48% 28px 28px;
+  background: var(--lavender);
+  box-shadow: var(--shadow);
+}
+
+.portraitFrame::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.portraitFrame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floatingNote {
+  position: absolute;
+  left: -2rem;
+  bottom: 12%;
+  display: grid;
+  gap: 0.2rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--ivory);
+  box-shadow: var(--shadow);
+  font-size: 0.82rem;
+}
+
+.floatingNote span {
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.sticker {
+  position: absolute;
+  top: 6%;
+  right: -1.5rem;
+  display: grid;
+  place-items: center;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: var(--peach);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  transform: rotate(12deg);
+}
+
+.marquee {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 100%;
+  overflow: hidden;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--soft-line);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  gap: 3rem;
+  animation: slide 30s linear infinite;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.marqueeTrack span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3rem;
+  white-space: nowrap;
+}
+
+.marqueeTrack i {
+  font-style: normal;
+  color: var(--ink);
+}
+
+.scrollHint {
+  position: absolute;
+  right: 5vw;
+  bottom: 4.2rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color 0.25s ease;
+}
+
+.scrollHint:hover {
+  color: var(--accent);
+}
+
+.scrollHint svg {
+  animation: nudge 2.4s ease-in-out infinite;
+}
+
+@keyframes nudge {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 1100px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .visual {
+    justify-self: start;
+    width: min(100%, 400px);
+  }
+
+  .scrollHint {
+    display: none;
+  }
+
+  .shapeOne {
+    left: -25%;
+  }
+
+  .shapeTwo {
+    right: -25%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 7rem;
+  }
+
+  .name {
+    font-size: clamp(2.7rem, 15cqw, 5rem);
+  }
+
+  .secondLine {
+    padding-left: 0;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .floatingNote {
+    left: 0;
+  }
+
+  .sticker {
+    right: 0;
+    width: 70px;
+    height: 70px;
+  }
+
+  .marqueeTrack {
+    animation-duration: 22s;
+  }
+}

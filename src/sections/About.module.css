@@ -1,0 +1,179 @@
+.about {
+  background:
+    radial-gradient(circle at 92% 8%, var(--accent-wash), transparent 42%),
+    var(--white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  gap: clamp(3rem, 7vw, 8rem);
+  align-items: start;
+}
+
+.text h2 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.lead {
+  max-width: 46ch;
+  font-family: var(--display);
+  font-size: clamp(1.45rem, 2.3vw, 2.1rem);
+  line-height: 1.18;
+}
+
+.body {
+  max-width: 54ch;
+  margin-top: 1.4rem;
+  color: var(--muted);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.stats dt {
+  font-family: var(--display);
+  font-size: clamp(2.4rem, 4vw, 3.8rem);
+  line-height: 1;
+}
+
+.stats dd {
+  margin-top: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.languages {
+  max-width: 430px;
+  margin-top: 2.8rem;
+}
+
+.languages ul {
+  margin-top: 1rem;
+  border-top: 1px solid var(--soft-line);
+}
+
+.languages li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--soft-line);
+  font-size: 0.9rem;
+}
+
+.languages li span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.visualColumn {
+  position: relative;
+  padding-top: 4rem;
+}
+
+.imageWrap {
+  position: relative;
+  width: min(100%, 420px);
+  margin-left: auto;
+  overflow: hidden;
+  border-radius: 50% 50% 20px 20px;
+  background: var(--lavender);
+  box-shadow: var(--shadow);
+}
+
+.imageWrap img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.imageLabel {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  background: var(--ivory);
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+}
+
+.pathCard {
+  width: min(100%, 420px);
+  margin: 2rem 0 0 auto;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--ivory);
+}
+
+.pathCard ol {
+  margin-top: 1rem;
+}
+
+.pathCard li {
+  display: grid;
+  grid-template-columns: auto 70px 1fr;
+  gap: 0.8rem;
+  align-items: baseline;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--soft-line);
+  font-size: 0.85rem;
+}
+
+.stepIndex {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  color: var(--accent);
+}
+
+.floatingOrb {
+  position: absolute;
+  top: 0;
+  right: -2rem;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--peach);
+  opacity: 0.75;
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .visualColumn {
+    max-width: 520px;
+    padding-top: 1rem;
+  }
+
+  .floatingOrb {
+    right: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+
+  .pathCard li {
+    grid-template-columns: auto 60px 1fr;
+    font-size: 0.78rem;
+  }
+}
