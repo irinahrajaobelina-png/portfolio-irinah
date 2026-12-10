@@ -13,7 +13,7 @@ export const expertiseGroups = [
     title: 'Backend Development',
     caption: 'Logique serveur et API',
     icon: Server,
-    skills: ['Node.js'],
+    skills: ['Node.js', 'PHP / Laravel', 'Java / Spring Boot'],
   },
   {
     id: 'programming',
