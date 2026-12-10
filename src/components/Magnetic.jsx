@@ -26,7 +26,13 @@ export default function Magnetic({ children, className = '', strength = 0.22 }) 
       onPointerMove={handleMove}
       onPointerLeave={reset}
     >
-      {children}
+      <motion.div
+        style={{ display: 'inline-flex' }}
+        animate={reducedMotion ? undefined : { y: [0, -4, 0], rotate: [0, -1, 0] }}
+        transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
+      >
+        {children}
+      </motion.div>
     </motion.div>
   )
 }

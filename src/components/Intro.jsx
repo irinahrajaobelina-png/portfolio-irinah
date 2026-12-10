@@ -2,7 +2,11 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import styles from './Intro.module.css'
 
-const letters = 'RAJAOBELINA YUAN IRINAH'.split('')
+const nameLines = ['RAJAOBELINA YUAN', 'IRINAH'].map((line) => line.split(''))
+const lineOffsets = nameLines.reduce(
+  (acc, line, index) => [...acc, index === 0 ? 0 : acc[index - 1] + nameLines[index - 1].length],
+  [],
+)
 
 export default function Intro() {
   const reducedMotion = useReducedMotion()
@@ -31,7 +35,7 @@ export default function Intro() {
       return undefined
     }
 
-    const timer = window.setTimeout(finish, 1900)
+    const timer = window.setTimeout(finish, 3000)
     return () => window.clearTimeout(timer)
   }, [visible, reducedMotion])
 
@@ -50,15 +54,22 @@ export default function Intro() {
           <div className={styles.inner}>
             <span className={styles.kicker}>The Soft Dimension — A Digital Journey</span>
             <p className={styles.name} aria-label="Rajaobelina Yuan Irinah">
-              {letters.map((letter, index) => (
-                <motion.span
-                  key={`${letter}-${index}`}
-                  initial={{ opacity: 0, y: 26, rotateX: -45 }}
-                  animate={{ opacity: 1, y: 0, rotateX: 0 }}
-                  transition={{ delay: 0.1 + index * 0.035, duration: 0.6 }}
-                >
-                  {letter === ' ' ? '\u00A0' : letter}
-                </motion.span>
+              {nameLines.map((line, lineIndex) => (
+                <span className={styles.line} key={lineIndex}>
+                  {line.map((letter, index) => {
+                    const position = lineOffsets[lineIndex] + index
+                    return (
+                      <motion.span
+                        key={`${letter}-${index}`}
+                        initial={{ opacity: 0, y: 26, rotateX: -45 }}
+                        animate={{ opacity: 1, y: 0, rotateX: 0 }}
+                        transition={{ delay: 0.1 + position * 0.08, duration: 0.7 }}
+                      >
+                        {letter === ' ' ? '\u00A0' : letter}
+                      </motion.span>
+                    )
+                  })}
+                </span>
               ))}
             </p>
             <div className={styles.orbit} aria-hidden="true">
@@ -70,7 +81,7 @@ export default function Intro() {
               <motion.span
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
-                transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 2.6, ease: [0.22, 1, 0.36, 1] }}
               />
             </div>
             <span className={styles.status}>Ouverture de l’expérience</span>

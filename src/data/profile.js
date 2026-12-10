@@ -6,6 +6,7 @@ export const profile = {
   location: 'Antananarivo, Madagascar',
   availabilityBadge: 'AVAILABLE FOR INTERNSHIP — DEC 2026 / JUN 2027',
   availabilityPeriod: '21 décembre 2026 — 05 juin 2027',
+  cvUrl: '/cv-rajaobelina-yuan-irinah.pdf',
   availabilityMessage:
     "À la recherche d'une opportunité de stage en développement web et mobile.",
   introduction:

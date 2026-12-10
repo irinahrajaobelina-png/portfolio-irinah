@@ -1,5 +1,7 @@
+import { useEffect } from 'react'
 import { ArrowUpRight, Images } from 'lucide-react'
 import {
+  animate,
   motion,
   useMotionTemplate,
   useMotionValue,
@@ -21,6 +23,29 @@ export default function ProjectCard({ project, index, onOpenGallery }) {
   const glowX = useMotionValue(50)
   const glowY = useMotionValue(50)
   const glow = useMotionTemplate`radial-gradient(320px circle at ${glowX}% ${glowY}%, rgba(182, 91, 61, 0.22), transparent 68%)`
+
+  useEffect(() => {
+    if (reducedMotion) return undefined
+    const canHover =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(hover: hover) and (pointer: fine)').matches
+    if (canHover) return undefined
+
+    const driftX = animate(glowX, [12, 88, 12], {
+      duration: 12,
+      repeat: Infinity,
+      ease: 'easeInOut',
+    })
+    const driftY = animate(glowY, [18, 82, 18], {
+      duration: 9,
+      repeat: Infinity,
+      ease: 'easeInOut',
+    })
+    return () => {
+      driftX.stop()
+      driftY.stop()
+    }
+  }, [reducedMotion, glowX, glowY])
 
   const handlePointerMove = (event) => {
     if (reducedMotion || event.pointerType === 'touch') return
@@ -63,6 +88,11 @@ export default function ProjectCard({ project, index, onOpenGallery }) {
           : { rotateX: springTiltX, rotateY: springTiltY, transformPerspective: 1100 }
       }
     >
+      <motion.div
+        style={{ willChange: 'transform' }}
+        animate={reducedMotion ? undefined : { y: [0, -6, 0] }}
+        transition={{ duration: 9, repeat: Infinity, ease: 'easeInOut', delay: (index % 3) * 0.6 }}
+      >
       <SmartLink
         to={`/projets/${project.slug}`}
         className={styles.link}
@@ -147,6 +177,7 @@ export default function ProjectCard({ project, index, onOpenGallery }) {
           </ul>
         </div>
       </SmartLink>
+      </motion.div>
     </motion.article>
   )
 }

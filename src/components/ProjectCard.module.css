@@ -262,6 +262,17 @@
   font-size: 0.72rem;
 }
 
+@media (hover: none) {
+  .spotlight {
+    opacity: 1;
+  }
+
+  .view {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @media (max-width: 640px) {
   .visual,
   .wide .visual {

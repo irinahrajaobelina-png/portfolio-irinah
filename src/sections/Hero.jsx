@@ -1,5 +1,5 @@
 import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react'
-import { ArrowDown, ArrowDownRight, ArrowUpRight, MapPin } from 'lucide-react'
+import { ArrowDown, ArrowDownRight, ArrowUpRight, Download, MapPin } from 'lucide-react'
 import Magnetic from '../components/Magnetic.jsx'
 import SmartLink from '../components/SmartLink.jsx'
 import { profile } from '../data/profile.js'
@@ -31,16 +31,12 @@ export default function Hero() {
 
   return (
     <section id="top" className={styles.hero} onPointerMove={handleMove} onPointerLeave={resetPointer}>
-      <motion.span
-        className={`${styles.shape} ${styles.shapeOne}`}
-        style={{ x: orbOneX, y: orbOneY }}
-        aria-hidden="true"
-      />
-      <motion.span
-        className={`${styles.shape} ${styles.shapeTwo}`}
-        style={{ x: orbTwoX, y: orbTwoY }}
-        aria-hidden="true"
-      />
+      <motion.div className={styles.orbLayer} style={{ x: orbOneX, y: orbOneY }} aria-hidden="true">
+        <span className={`${styles.shape} ${styles.shapeOne}`} />
+      </motion.div>
+      <motion.div className={styles.orbLayer} style={{ x: orbTwoX, y: orbTwoY }} aria-hidden="true">
+        <span className={`${styles.shape} ${styles.shapeTwo}`} />
+      </motion.div>
       <motion.span
         className={styles.ring}
         style={{ x: orbTwoX, y: orbOneY }}
@@ -126,6 +122,11 @@ export default function Hero() {
               <SmartLink to="/#contact" className={styles.cta}>
                 Me contacter <ArrowDownRight size={18} aria-hidden="true" />
               </SmartLink>
+            </Magnetic>
+            <Magnetic className={styles.magnetic}>
+              <a className={styles.cta} href={profile.cvUrl} download>
+                Télécharger mon CV <Download size={18} aria-hidden="true" />
+              </a>
             </Magnetic>
           </motion.div>
 

@@ -91,6 +91,7 @@
   border-radius: 50% 50% 20px 20px;
   background: var(--lavender);
   box-shadow: var(--shadow);
+  animation: imageFloat 10s ease-in-out infinite;
 }
 
 .imageWrap img {
@@ -163,6 +164,16 @@
 
   .floatingOrb {
     right: 0;
+  }
+}
+
+@keyframes imageFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(-0.6deg);
   }
 }
 

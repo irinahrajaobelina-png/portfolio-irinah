@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Download, Mail, MapPin, Phone } from 'lucide-react'
 import AnimatedText from '../components/AnimatedText.jsx'
 import CopyEmailButton from '../components/CopyEmailButton.jsx'
 import FloatingShapes from '../components/FloatingShapes.jsx'
@@ -31,11 +31,18 @@ export default function Contact() {
             description={profile.availabilityMessage}
           />
           <Reveal delay={0.18}>
-            <Magnetic className={styles.magnetic}>
-              <a className={styles.mainCta} href={mailto}>
-                Écrire un email <ArrowUpRight size={20} aria-hidden="true" />
-              </a>
-            </Magnetic>
+            <div className={styles.headActions}>
+              <Magnetic className={styles.magnetic}>
+                <a className={styles.mainCta} href={mailto}>
+                  Écrire un email <ArrowUpRight size={20} aria-hidden="true" />
+                </a>
+              </Magnetic>
+              <Magnetic className={styles.magnetic}>
+                <a className={styles.ghostCta} href={profile.cvUrl} download>
+                  Télécharger le CV <Download size={18} aria-hidden="true" />
+                </a>
+              </Magnetic>
+            </div>
           </Reveal>
         </div>
 

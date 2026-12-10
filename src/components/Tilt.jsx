@@ -37,7 +37,13 @@ export default function Tilt({
           : { rotateX: springX, rotateY: springY, transformPerspective: perspective }
       }
     >
-      {children}
+      <motion.div
+        style={{ transformStyle: 'preserve-3d' }}
+        animate={reducedMotion ? undefined : { y: [0, -5, 0], rotateZ: [0, 0.8, 0] }}
+        transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}
+      >
+        {children}
+      </motion.div>
     </motion.div>
   )
 }

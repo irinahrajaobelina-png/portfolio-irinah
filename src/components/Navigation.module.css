@@ -114,6 +114,7 @@
   border-radius: 50%;
   background: var(--sage);
   box-shadow: 0 0 0 4px rgba(201, 215, 197, 0.4);
+  animation: statusPulse 2.6s ease-in-out infinite;
 }
 
 .menuButton {
@@ -178,5 +179,15 @@
 @media (min-width: 1101px) {
   .mobilePanel {
     display: none;
+  }
+}
+
+@keyframes statusPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px rgba(201, 215, 197, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(201, 215, 197, 0);
   }
 }
